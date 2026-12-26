@@ -11,7 +11,7 @@ I work mainly with Python and Go, building systems for document understanding, i
 ### What I work with
 
 **Languages:** Python • Go • SQL  
-**ML & AI:** NLP • LLMs • RAG • LangChain • LangSmith  
+**ML & AI:** NLP • LLMs • RAG • GraphRAG • LangChain • LangSmith  
 **Data & Search:** PostgreSQL • Redis • Pinecone  
 **Services & Cloud:** FastAPI • Django • AWS • Docker
 
